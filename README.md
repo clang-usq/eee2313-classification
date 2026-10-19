@@ -4,6 +4,6 @@
 
 Click **Open in Colab** to open the existing equipment classification notebook, then connect to a runtime to run it. The notebook code is unchanged from the downloaded Colab copy.
 
-To save notebook edits back to this repository from Colab, use **File > Save a copy in GitHub** and select `clang-usq/eee2313-classification` and the existing notebook path. Colab may ask you to authorize access to GitHub.
+To save notebook edits back to this repository use GitHub local repo and standard push pull
 
-Images and ZIP uploads are supplied separately when running the notebook.
+Images and ZIP uploads are to be uploaded when using the notebook
