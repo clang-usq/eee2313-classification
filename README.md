@@ -4,18 +4,17 @@
 
 Click **Open in Colab** to open the equipment classification notebook, then connect to a runtime to run it.
 
-<<<<<<< HEAD
 To save notebook edits back to this repository use GitHub local repo and standard push pull
 
 Images and ZIP uploads are to be uploaded when using the notebook
-=======
+
 All 5 members are collaborators and can make code changes to Github source. Use Github to make code changes to main branch and then reopen via the link above.
 
 ## Settings
 
 Adjust these in the settings cell near the top of the notebook, then run that cell to apply your changes.
 
-| Setting | Default | 
+| Setting | Default | Purpose |
 | --- | --- | --- |
 | `VERBOSE_OUTPUT` | `True` | Shows outputs in the terminal under each cell. Set to `False` for less output |
 | `TRAINING_ALLOCATION` | `0.7` | Allocates approximately 70% of each class's photos to training. |
@@ -27,7 +26,7 @@ Adjust these in the settings cell near the top of the notebook, then run that ce
 
 ## Running the model
 
-Run the cells from the beginning. 
+Run the cells from the beginning.
 Choose either options for loading dataset Options use a single zip folder, with each subfolder classified as a class with the photos directly inside each class folder. The folder names become the class labels.
 
 ### Option 1: Drop the zip into colabs main terminal
@@ -42,4 +41,3 @@ Keep only the intended ZIP in that folder: the current code checks for `equipmen
 1. Start with no `equipment.zip` in the working folder.
 2. Run the notebook and it uses `colab_files.upload()` to opens a file chooser below the cell.
 3. Select one dataset zip and wait for the upload to finish - This takes a few minutes (up to 7 minutes) with 100MB or so of photos.
->>>>>>> dev
