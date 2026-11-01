@@ -2,11 +2,7 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/clang-usq/eee2313-classification/blob/main/ENP2313_Equipment_Classification%20%282%29.ipynb)
 
-Click **Open in Colab** to open the equipment classification notebook, then connect to a runtime to run it.
-
-To save notebook edits back to this repository use GitHub local repo and standard push pull
-
-Images and ZIP uploads are to be uploaded when using the notebook
+This notebook supports both Google Colab and local Jupyter environments such as VS Code. Run the cells from top to bottom; it detects the environment and selects the appropriate dataset upload and Plotly display behaviour.
 
 All 5 members are collaborators and can make code changes to Github source. Use Github to make code changes to main branch and then reopen via the link above.
 
@@ -24,20 +20,24 @@ Adjust these in the settings cell near the top of the notebook, then run that ce
 | `EPOCH_COUNTS` | `10` | Number of complete passes through the training dataset in the loop |
 | `SAVE_REQUIRED` | `False` | Set to `True` to save the trained model weights and class names when the final save cell runs. |
 
-## Running the model
+## Running in Google Colab
 
-Run the cells from the beginning.
-Choose either options for loading dataset Options use a single zip folder, with each subfolder classified as a class with the photos directly inside each class folder. The folder names become the class labels.
+1. Click **Open in Colab** and connect to a runtime. 
+2. Upload the dataset ZIP named "equipment.zip" to the runtime's working folder, or let the dataset cell run to be prompted to upload by the kernel (slower).
 
-### Option 1: Drop the zip into colabs main terminal
+## Running locally in Jupyter / VS Code
 
-1. Must name the dataset ZIP `equipment.zip`. Open the **Files** tab on the left and drag the zip into the current working folder. Wait for the upload to finish before proceed. This method is much faster than using the uplaod for some reason.
-2. The notebook detects that `equipment.zip` is already present and skips the file chooserfor `Option 2` below.
+1. Install Pytorch on local PC to run the model on your PC hardware through VSC. This only has to be done once. https://pytorch.org/get-started/locally/ will tell you how, eg. run "%pip install torch torchvision" on pc terminal or in a cell in notebook to install pytorch for running on CPU. Restart kernel after if required.
+2. In the notebook, select kernel (IE Latest version of python).
+3. Upload the dataset ZIP named "equipment.zip" to the runtime's working folder, or let the dataset cell run to be prompted to upload by the kernel (slower).
+4. Run the cells from the beginning.
 
-Keep only the intended ZIP in that folder: the current code checks for `equipment.zip`, then searches the folder for `.zip` files and uses the last one it finds.
+Place the dataset ZIP in the notebook's current working directory, or set `LOCAL_DATASET_ZIP` in the settings cell to its path. The default is `equipment.zip`. If using a relative path, it is resolved from the notebook's current working directory.
 
-### Option 2: Upload through the notebook
+## Dataset format
 
-1. Start with no `equipment.zip` in the working folder.
-2. Run the notebook and it uses `colab_files.upload()` to opens a file chooser below the cell.
-3. Select one dataset zip and wait for the upload to finish - This takes a few minutes (up to 7 minutes) with 100MB or so of photos.
+Use one ZIP file with each equipment class in its own folder and the photos inside those class folders. The folder names become the class labels. Run the cells from the beginning after providing the ZIP.
+
+## Saving changes
+
+To save notebook edits back to this repository, use the local Git repository and standard Git pull/push workflow. The dataset ZIP is not included in the repository; upload it to each runtime or keep it in your local working folder.

@@ -4,7 +4,11 @@ __pycache__/
 .venv/
 dataset/
 data/
+/images/
 *.zip
 .env
 .env.*
 !.env.example
+
+# Generated notebook results
+*.csv
