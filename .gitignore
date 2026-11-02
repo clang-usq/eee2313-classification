@@ -3,8 +3,10 @@ __pycache__/
 *.py[cod]
 .venv/
 dataset/
+images/
 data/
 *.zip
 .env
 .env.*
 !.env.example
+*.csv
