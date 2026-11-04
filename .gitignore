@@ -10,3 +10,6 @@ data/
 .env.*
 !.env.example
 *.csv
+
+*.pth
+tempCodeRunnerFile.ipynb
